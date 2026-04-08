@@ -1,0 +1,136 @@
+﻿
+======================================================================
+  BACKTEST: ETH ù Verifying paper claims
+  Device: cuda
+======================================================================
+
+----------------------------------------------------------------------
+  PART A: Walk-Forward Evaluation
+----------------------------------------------------------------------
+
+  Fold 1: Train [0:200], Test [200:230]
+    LSTM: MAPE=1.506%, Acc=98.49%
+    FinBERT-LSTM: MAPE=1.995%, Acc=98.01%
+    Bi-LSTM: MAPE=2.652%, Acc=97.35%
+    FinBERT-Bi-LSTM: MAPE=0.967%, Acc=99.03%
+
+  Fold 2: Train [0:230], Test [230:260]
+    LSTM: MAPE=1.502%, Acc=98.50%
+    FinBERT-LSTM: MAPE=1.246%, Acc=98.75%
+    Bi-LSTM: MAPE=2.613%, Acc=97.39%
+    FinBERT-Bi-LSTM: MAPE=1.225%, Acc=98.78%
+
+  Fold 3: Train [0:260], Test [260:290]
+    LSTM: MAPE=1.900%, Acc=98.10%
+    FinBERT-LSTM: MAPE=3.670%, Acc=96.33%
+    Bi-LSTM: MAPE=1.289%, Acc=98.71%
+    FinBERT-Bi-LSTM: MAPE=2.657%, Acc=97.34%
+
+  Fold 4: Train [0:290], Test [290:320]
+    LSTM: MAPE=2.098%, Acc=97.90%
+    FinBERT-LSTM: MAPE=2.730%, Acc=97.27%
+    Bi-LSTM: MAPE=1.844%, Acc=98.16%
+    FinBERT-Bi-LSTM: MAPE=2.313%, Acc=97.69%
+
+  Fold 5: Train [0:320], Test [320:350]
+    LSTM: MAPE=6.827%, Acc=93.17%
+    FinBERT-LSTM: MAPE=6.266%, Acc=93.73%
+    Bi-LSTM: MAPE=4.831%, Acc=95.17%
+    FinBERT-Bi-LSTM: MAPE=4.289%, Acc=95.71%
+
+  Fold 6: Train [0:350], Test [350:380]
+    LSTM: MAPE=2.634%, Acc=97.37%
+    FinBERT-LSTM: MAPE=3.109%, Acc=96.89%
+    Bi-LSTM: MAPE=2.360%, Acc=97.64%
+    FinBERT-Bi-LSTM: MAPE=2.450%, Acc=97.55%
+
+  Fold 7: Train [0:380], Test [380:410]
+    LSTM: MAPE=3.788%, Acc=96.21%
+    FinBERT-LSTM: MAPE=2.601%, Acc=97.40%
+    Bi-LSTM: MAPE=1.971%, Acc=98.03%
+    FinBERT-Bi-LSTM: MAPE=4.726%, Acc=95.27%
+
+  Fold 8: Train [0:410], Test [410:440]
+    LSTM: MAPE=10.702%, Acc=89.30%
+    FinBERT-LSTM: MAPE=11.419%, Acc=88.58%
+    Bi-LSTM: MAPE=13.843%, Acc=86.16%
+    FinBERT-Bi-LSTM: MAPE=13.907%, Acc=86.09%
+
+  Fold 9: Train [0:440], Test [440:470]
+    LSTM: MAPE=9.645%, Acc=90.35%
+    FinBERT-LSTM: MAPE=8.467%, Acc=91.53%
+    Bi-LSTM: MAPE=3.336%, Acc=96.66%
+    FinBERT-Bi-LSTM: MAPE=5.787%, Acc=94.21%
+
+  Fold 10: Train [0:470], Test [470:500]
+    LSTM: MAPE=3.621%, Acc=96.38%
+    FinBERT-LSTM: MAPE=2.639%, Acc=97.36%
+    Bi-LSTM: MAPE=2.914%, Acc=97.09%
+    FinBERT-Bi-LSTM: MAPE=2.994%, Acc=97.01%
+
+  Fold 11: Train [0:500], Test [500:530]
+    LSTM: MAPE=2.301%, Acc=97.70%
+    FinBERT-LSTM: MAPE=2.762%, Acc=97.24%
+    Bi-LSTM: MAPE=4.370%, Acc=95.63%
+    FinBERT-Bi-LSTM: MAPE=4.394%, Acc=95.61%
+
+  Fold 12: Train [0:530], Test [530:560]
+    LSTM: MAPE=1.922%, Acc=98.08%
+    FinBERT-LSTM: MAPE=2.326%, Acc=97.67%
+    Bi-LSTM: MAPE=6.029%, Acc=93.97%
+    FinBERT-Bi-LSTM: MAPE=4.445%, Acc=95.55%
+
+----------------------------------------------------------------------
+  PART B: One-Day-Ahead Trading Backtest (single split)
+----------------------------------------------------------------------
+
+--- LSTM ---
+  MAPE: 6.599% | DA: 52.0%
+  Strategy: $-11,434 (Sharpe: -0.65) | B&H: $-29,035 (Sharpe: -1.92) | Beats B&H: True
+
+--- FinBERT-LSTM ---
+  MAPE: 5.043% | DA: 52.0%
+  Strategy: $-4,678 (Sharpe: -0.15) | B&H: $-29,035 (Sharpe: -1.92) | Beats B&H: True
+
+--- Bi-LSTM ---
+  MAPE: 3.069% | DA: 46.8%
+  Strategy: $-17,050 (Sharpe: -1.60) | B&H: $-29,035 (Sharpe: -1.92) | Beats B&H: True
+
+--- FinBERT-Bi-LSTM ---
+  MAPE: 3.319% | DA: 52.0%
+  Strategy: $-4,117 (Sharpe: -0.10) | B&H: $-29,035 (Sharpe: -1.92) | Beats B&H: True
+
+----------------------------------------------------------------------
+  PART C: Paper Claims Verification
+----------------------------------------------------------------------
+
+======================================================================
+  CLAIMS VERIFICATION SUMMARY ù ETH
+======================================================================
+
+  FinBERT-enhanced models outperform plain LSTM/BiLSTM
+    -> Verdict: NOT SUPPORTED
+
+  BiLSTM models generally outperform unidirectional LSTM
+    -> Verdict: NOT SUPPORTED
+
+  Deep learning models significantly outperform simple baselines
+    -> Verdict: NOT SUPPORTED
+
+  The model-based trading strategy generates profits
+    -> Verdict: NOT SUPPORTED
+
+Backtest report saved to C:\Users\Administrator\Documents\finBert-bilstm\results\ETH_backtest_report.json
+
+======================================================================
+  FINAL VERDICT -- ETH
+======================================================================
+  FinBERT-enhanced models outperform plain LSTM/BiLSTM
+    -> NOT SUPPORTED
+  BiLSTM models generally outperform unidirectional LSTM
+    -> NOT SUPPORTED
+  Deep learning models significantly outperform simple baselines
+    -> NOT SUPPORTED
+  The model-based trading strategy generates profits
+    -> NOT SUPPORTED
+

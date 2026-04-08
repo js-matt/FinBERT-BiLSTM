@@ -1,0 +1,506 @@
+{
+  "crypto": "BTC",
+  "num_days": 586,
+  "walk_forward": {
+    "Naive": {
+      "aggregate_metrics": {
+        "MAE": 878.9791937934028,
+        "MAPE": 1.725150991858108,
+        "Accuracy": 98.27484900814189
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 45.68,
+        "correct": 164,
+        "total": 359,
+        "p_value_vs_random": 0.9544,
+        "significant_vs_random": false
+      },
+      "num_folds": 12,
+      "is_baseline": true
+    },
+    "SMA-10": {
+      "aggregate_metrics": {
+        "MAE": 1745.3889702690972,
+        "MAPE": 3.5304156228721837,
+        "Accuracy": 96.46958437712782
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 46.52,
+        "correct": 167,
+        "total": 359,
+        "p_value_vs_random": 0.915,
+        "significant_vs_random": false
+      },
+      "num_folds": 12,
+      "is_baseline": true
+    },
+    "Drift": {
+      "aggregate_metrics": {
+        "MAE": 962.891259765625,
+        "MAPE": 1.8916582176590275,
+        "Accuracy": 98.10834178234097
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 47.35,
+        "correct": 170,
+        "total": 359,
+        "p_value_vs_random": 0.8544,
+        "significant_vs_random": false
+      },
+      "num_folds": 12,
+      "is_baseline": true
+    },
+    "LSTM": {
+      "aggregate_metrics": {
+        "MAE": 2011.0160210503473,
+        "MAPE": 3.7867815367425757,
+        "Accuracy": 96.21321846325742
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 42.9,
+        "correct": 154,
+        "total": 359,
+        "p_value_vs_random": 0.997,
+        "significant_vs_random": false
+      },
+      "dm_test_vs_naive": {
+        "dm_stat": 5.243,
+        "p_value": 0.0,
+        "significant": true,
+        "interpretation": "Model 1 significantly worse (p=0.0000)"
+      },
+      "num_folds": 12,
+      "per_fold_accuracy": [
+        99.02852630615234,
+        98.4748764038086,
+        98.68243408203125,
+        94.90229797363281,
+        95.06822967529297,
+        97.76409149169922,
+        97.03851318359375,
+        86.43619537353516,
+        96.85999298095703,
+        95.60735321044922,
+        97.19847106933594,
+        97.49762725830078
+      ],
+      "is_baseline": false
+    },
+    "FinBERT-LSTM": {
+      "aggregate_metrics": {
+        "MAE": 1822.4735568576389,
+        "MAPE": 3.4705868466508814,
+        "Accuracy": 96.52941315334913
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 45.13,
+        "correct": 162,
+        "total": 359,
+        "p_value_vs_random": 0.9714,
+        "significant_vs_random": false
+      },
+      "dm_test_vs_naive": {
+        "dm_stat": 5.0141,
+        "p_value": 0.0,
+        "significant": true,
+        "interpretation": "Model 1 significantly worse (p=0.0000)"
+      },
+      "num_folds": 12,
+      "per_fold_accuracy": [
+        98.55320739746094,
+        97.84846496582031,
+        98.40312194824219,
+        95.1893081665039,
+        97.47750091552734,
+        97.3707275390625,
+        97.0146255493164,
+        89.11322021484375,
+        96.61018371582031,
+        97.98491668701172,
+        95.7139892578125,
+        97.07367706298828
+      ],
+      "is_baseline": false
+    },
+    "Bi-LSTM": {
+      "aggregate_metrics": {
+        "MAE": 1706.0264268663195,
+        "MAPE": 3.405755227445078,
+        "Accuracy": 96.59424477255492
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 45.96,
+        "correct": 165,
+        "total": 359,
+        "p_value_vs_random": 0.9434,
+        "significant_vs_random": false
+      },
+      "dm_test_vs_naive": {
+        "dm_stat": 6.4774,
+        "p_value": 0.0,
+        "significant": true,
+        "interpretation": "Model 1 significantly worse (p=0.0000)"
+      },
+      "num_folds": 12,
+      "per_fold_accuracy": [
+        97.84812927246094,
+        98.85123443603516,
+        98.78868103027344,
+        92.30290222167969,
+        94.99272155761719,
+        98.02279663085938,
+        97.26197814941406,
+        93.36345672607422,
+        95.62767028808594,
+        95.82876586914062,
+        98.6198959350586,
+        97.62271118164062
+      ],
+      "is_baseline": false
+    },
+    "FinBERT-Bi-LSTM": {
+      "aggregate_metrics": {
+        "MAE": 1931.8173231336805,
+        "MAPE": 3.844636716940328,
+        "Accuracy": 96.15536328305967
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 47.08,
+        "correct": 169,
+        "total": 359,
+        "p_value_vs_random": 0.8772,
+        "significant_vs_random": false
+      },
+      "dm_test_vs_naive": {
+        "dm_stat": 5.7618,
+        "p_value": 0.0,
+        "significant": true,
+        "interpretation": "Model 1 significantly worse (p=0.0000)"
+      },
+      "num_folds": 12,
+      "per_fold_accuracy": [
+        98.6857681274414,
+        98.54806518554688,
+        97.32400512695312,
+        94.19823455810547,
+        93.96150207519531,
+        97.23187255859375,
+        95.27583312988281,
+        91.01052856445312,
+        97.2681884765625,
+        96.21705627441406,
+        98.5314712524414,
+        95.61183166503906
+      ],
+      "is_baseline": false
+    }
+  },
+  "trading": {
+    "LSTM": {
+      "prediction_metrics": {
+        "MAE": 1457.667724609375,
+        "MAPE": 2.322476625442505,
+        "Accuracy": 97.67752075195312
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 49.35,
+        "correct": 38,
+        "total": 77,
+        "p_value_vs_random": 0.5901,
+        "significant_vs_random": false
+      },
+      "trading": {
+        "initial_capital": 100000,
+        "final_value": 117220.41,
+        "profit": 17220.41,
+        "num_trades": 5,
+        "total_return_pct": 17.22,
+        "sharpe_ratio": 1.8255,
+        "sortino_ratio": 1.5008,
+        "max_drawdown_pct": 12.19,
+        "calmar_ratio": 4.6476,
+        "win_rate_pct": 11.69,
+        "annualized_return_pct": 56.66,
+        "annualized_volatility_pct": 31.04
+      },
+      "buy_and_hold": {
+        "final_value": 90819.4921875,
+        "profit": -9180.509765625,
+        "total_return_pct": -9.180000305175781,
+        "sharpe_ratio": -0.5363,
+        "sortino_ratio": -0.8647,
+        "max_drawdown_pct": 24.020000457763672,
+        "calmar_ratio": -0.9465000033378601,
+        "win_rate_pct": 46.75,
+        "annualized_return_pct": -22.739999771118164,
+        "annualized_volatility_pct": 42.4
+      },
+      "outperforms_buy_and_hold": true,
+      "num_trades": 5
+    },
+    "FinBERT-LSTM": {
+      "prediction_metrics": {
+        "MAE": 2979.36376953125,
+        "MAPE": 4.606406211853027,
+        "Accuracy": 95.39359283447266
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 50.65,
+        "correct": 39,
+        "total": 77,
+        "p_value_vs_random": 0.5,
+        "significant_vs_random": false
+      },
+      "trading": {
+        "initial_capital": 100000,
+        "final_value": 113855.82,
+        "profit": 13855.82,
+        "num_trades": 3,
+        "total_return_pct": 13.86,
+        "sharpe_ratio": 1.3991,
+        "sortino_ratio": 1.4157,
+        "max_drawdown_pct": 11.1,
+        "calmar_ratio": 4.3457,
+        "win_rate_pct": 18.18,
+        "annualized_return_pct": 48.23,
+        "annualized_volatility_pct": 34.47
+      },
+      "buy_and_hold": {
+        "final_value": 90819.4921875,
+        "profit": -9180.509765625,
+        "total_return_pct": -9.180000305175781,
+        "sharpe_ratio": -0.5363,
+        "sortino_ratio": -0.8647,
+        "max_drawdown_pct": 24.020000457763672,
+        "calmar_ratio": -0.9465000033378601,
+        "win_rate_pct": 46.75,
+        "annualized_return_pct": -22.739999771118164,
+        "annualized_volatility_pct": 42.4
+      },
+      "outperforms_buy_and_hold": true,
+      "num_trades": 3
+    },
+    "Bi-LSTM": {
+      "prediction_metrics": {
+        "MAE": 2775.476806640625,
+        "MAPE": 4.316506862640381,
+        "Accuracy": 95.6834945678711
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 46.75,
+        "correct": 36,
+        "total": 77,
+        "p_value_vs_random": 0.7528,
+        "significant_vs_random": false
+      },
+      "trading": {
+        "initial_capital": 100000,
+        "final_value": 107763.95,
+        "profit": 7763.95,
+        "num_trades": 3,
+        "total_return_pct": 7.76,
+        "sharpe_ratio": 0.8622,
+        "sortino_ratio": 0.9382,
+        "max_drawdown_pct": 12.14,
+        "calmar_ratio": 2.5165,
+        "win_rate_pct": 18.18,
+        "annualized_return_pct": 30.54,
+        "annualized_volatility_pct": 35.43
+      },
+      "buy_and_hold": {
+        "final_value": 90819.4921875,
+        "profit": -9180.509765625,
+        "total_return_pct": -9.180000305175781,
+        "sharpe_ratio": -0.5363,
+        "sortino_ratio": -0.8647,
+        "max_drawdown_pct": 24.020000457763672,
+        "calmar_ratio": -0.9465000033378601,
+        "win_rate_pct": 46.75,
+        "annualized_return_pct": -22.739999771118164,
+        "annualized_volatility_pct": 42.4
+      },
+      "outperforms_buy_and_hold": true,
+      "num_trades": 3
+    },
+    "FinBERT-Bi-LSTM": {
+      "prediction_metrics": {
+        "MAE": 3429.93994140625,
+        "MAPE": 5.187911033630371,
+        "Accuracy": 94.81208801269531
+      },
+      "directional_accuracy": {
+        "directional_accuracy_pct": 50.65,
+        "correct": 39,
+        "total": 77,
+        "p_value_vs_random": 0.5,
+        "significant_vs_random": false
+      },
+      "trading": {
+        "initial_capital": 100000,
+        "final_value": 114139.27,
+        "profit": 14139.27,
+        "num_trades": 1,
+        "total_return_pct": 14.14,
+        "sharpe_ratio": 2.0084,
+        "sortino_ratio": 2879046.9044,
+        "max_drawdown_pct": 1.65,
+        "calmar_ratio": 27.6312,
+        "win_rate_pct": 2.6,
+        "annualized_return_pct": 45.7,
+        "annualized_volatility_pct": 22.76
+      },
+      "buy_and_hold": {
+        "final_value": 90819.4921875,
+        "profit": -9180.509765625,
+        "total_return_pct": -9.180000305175781,
+        "sharpe_ratio": -0.5363,
+        "sortino_ratio": -0.8647,
+        "max_drawdown_pct": 24.020000457763672,
+        "calmar_ratio": -0.9465000033378601,
+        "win_rate_pct": 46.75,
+        "annualized_return_pct": -22.739999771118164,
+        "annualized_volatility_pct": 42.4
+      },
+      "outperforms_buy_and_hold": true,
+      "num_trades": 1
+    }
+  },
+  "claims": {
+    "claim_1_finbert_outperforms": {
+      "paper_claim": "FinBERT-enhanced models outperform plain LSTM/BiLSTM",
+      "results": [
+        {
+          "pair": "FinBERT-LSTM vs LSTM",
+          "finbert_accuracy": 96.53,
+          "plain_accuracy": 96.21,
+          "finbert_wins_accuracy": true,
+          "finbert_da": 45.13,
+          "plain_da": 42.9,
+          "finbert_wins_da": true
+        },
+        {
+          "pair": "FinBERT-Bi-LSTM vs Bi-LSTM",
+          "finbert_accuracy": 96.16,
+          "plain_accuracy": 96.59,
+          "finbert_wins_accuracy": false,
+          "finbert_da": 47.08,
+          "plain_da": 45.96,
+          "finbert_wins_da": true
+        }
+      ],
+      "verdict": "SUPPORTED",
+      "note": "Sentiment data is synthetic; real news sentiment needed for fair evaluation"
+    },
+    "claim_2_bilstm_outperforms_lstm": {
+      "paper_claim": "BiLSTM models generally outperform unidirectional LSTM",
+      "results": [
+        {
+          "pair": "Bi-LSTM vs LSTM",
+          "bilstm_accuracy": 96.59,
+          "lstm_accuracy": 96.21,
+          "bilstm_wins": true,
+          "bilstm_da": 45.96,
+          "lstm_da": 42.9,
+          "bilstm_wins_da": true
+        },
+        {
+          "pair": "FinBERT-Bi-LSTM vs FinBERT-LSTM",
+          "bilstm_accuracy": 96.16,
+          "lstm_accuracy": 96.53,
+          "bilstm_wins": false,
+          "bilstm_da": 47.08,
+          "lstm_da": 45.13,
+          "bilstm_wins_da": true
+        }
+      ],
+      "verdict": "SUPPORTED"
+    },
+    "claim_3_beats_baselines": {
+      "paper_claim": "Deep learning models significantly outperform simple baselines",
+      "baseline_naive_accuracy": 98.27,
+      "baseline_sma_accuracy": 96.47,
+      "model_accuracies": {
+        "LSTM": 96.21,
+        "FinBERT-LSTM": 96.53,
+        "Bi-LSTM": 96.59,
+        "FinBERT-Bi-LSTM": 96.16
+      },
+      "dm_tests_vs_naive": {
+        "LSTM": {
+          "dm_stat": 5.243,
+          "p_value": 0.0,
+          "significant": true,
+          "interpretation": "Model 1 significantly worse (p=0.0000)"
+        },
+        "FinBERT-LSTM": {
+          "dm_stat": 5.0141,
+          "p_value": 0.0,
+          "significant": true,
+          "interpretation": "Model 1 significantly worse (p=0.0000)"
+        },
+        "Bi-LSTM": {
+          "dm_stat": 6.4774,
+          "p_value": 0.0,
+          "significant": true,
+          "interpretation": "Model 1 significantly worse (p=0.0000)"
+        },
+        "FinBERT-Bi-LSTM": {
+          "dm_stat": 5.7618,
+          "p_value": 0.0,
+          "significant": true,
+          "interpretation": "Model 1 significantly worse (p=0.0000)"
+        }
+      },
+      "models_beating_naive": "0/4",
+      "verdict": "NOT SUPPORTED"
+    },
+    "claim_4_profitable_trading": {
+      "paper_claim": "The model-based trading strategy generates profits",
+      "results": [
+        {
+          "model": "LSTM",
+          "strategy_return": 17.22,
+          "strategy_sharpe": 1.8255,
+          "strategy_max_dd": 12.19,
+          "bh_return": -9.180000305175781,
+          "bh_sharpe": -0.5363,
+          "outperforms_bh": true,
+          "num_trades": 5
+        },
+        {
+          "model": "FinBERT-LSTM",
+          "strategy_return": 13.86,
+          "strategy_sharpe": 1.3991,
+          "strategy_max_dd": 11.1,
+          "bh_return": -9.180000305175781,
+          "bh_sharpe": -0.5363,
+          "outperforms_bh": true,
+          "num_trades": 3
+        },
+        {
+          "model": "Bi-LSTM",
+          "strategy_return": 7.76,
+          "strategy_sharpe": 0.8622,
+          "strategy_max_dd": 12.14,
+          "bh_return": -9.180000305175781,
+          "bh_sharpe": -0.5363,
+          "outperforms_bh": true,
+          "num_trades": 3
+        },
+        {
+          "model": "FinBERT-Bi-LSTM",
+          "strategy_return": 14.14,
+          "strategy_sharpe": 2.0084,
+          "strategy_max_dd": 1.65,
+          "bh_return": -9.180000305175781,
+          "bh_sharpe": -0.5363,
+          "outperforms_bh": true,
+          "num_trades": 1
+        }
+      ],
+      "profitable_models": "4/4",
+      "beats_buy_and_hold": "4/4",
+      "verdict": "SUPPORTED"
+    }
+  }
+}
